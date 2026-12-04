@@ -54,6 +54,11 @@ Welcome to the Computer Vision and Intelligence lab! Here are the amazing indivi
     <img src="/images/lab/029.jpg">
     <h3> Yu-Chen Tseng </h3>
   </div>
+  <div class="lab-member">
+    <img src="/images/lab/030.jpg">
+    <h3> Yu-Chun Liu </h3>
+  </div>
+  
 </div>
 
 ---
