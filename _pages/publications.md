@@ -32,7 +32,7 @@ Shang-Fu Chen, **Jhih-Ciang Wu**, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung 
 
 * See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection  
 Shang-Fu Chen, Kuan-Chuan Peng, **Jhih-Ciang Wu**, Wen-Huang Cheng, and Kailung Hua    
-*ACM MM 2026* [[paper]]([https://arxiv.org/pdf/2608.25168](https://dl.acm.org/doi/10.1145/3767308.3835123))
+*ACM MM 2026* [[paper]](https://dl.acm.org/doi/10.1145/3767308.3835123)
 
 * Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery  
 Tzu-Chien Huang and **Jhih-Ciang Wu**   
