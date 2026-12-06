@@ -36,7 +36,7 @@ Shang-Fu Chen, Kuan-Chuan Peng, **Jhih-Ciang Wu**, Wen-Huang Cheng, and Kailung 
 
 * Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery  
 Tzu-Chien Huang and **Jhih-Ciang Wu**   
-*ICME 2026* <!-- (Accepting rate = 28.89% (1101/3810)) -->
+*ICME 2026* [[paper]](https://ieeexplore.ieee.org/document/11791512) <!-- (Accepting rate = 28.89% (1101/3810)) -->
 
 * InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing    
 Kun-Hsiang Lin, Yu-Wen Tseng, Kang-Yang Huang, **Jhih-Ciang Wu**, and Wen-Huang Cheng   
@@ -72,7 +72,7 @@ Hsiu-Hua Chou , Ruyi Xu , Kang-Yang Huang , **Jhih-Ciang Wu**, Hong-Han Shuai, a
 
 * Learning Efficient Interaction Anchor for HOI Detection  
 Lirong Xue, Kang-Yang Huang, Rong Chao, **Jhih-Ciang Wu**, Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng   
-*ICME 2024 Oral* [[paper]](https://www.computer.org/csdl/proceedings-article/icme/2024/10687459/20F0lhdf1ew)
+*ICME 2024 Oral* [[paper]](https://ieeexplore.ieee.org/document/10687459)
 
 * TrajFine: Predicted Trajectory Refinement for Pedestrian Trajectory Forecasting  
 Kuan-Lin Wang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
