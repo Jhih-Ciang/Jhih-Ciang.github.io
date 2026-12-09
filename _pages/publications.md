@@ -19,8 +19,8 @@ author_profile: true
 }
 
 .pub-image {
-  flex: 0 0 200px;
-  width: 200px;
+  flex: 0 0 280px;
+  width: 280px;
 }
 
 .pub-image img {
@@ -52,16 +52,13 @@ author_profile: true
 }
 </style>
 
-
 ## arXiv Preprints
 
 <div class="pub-item">
   <div class="pub-image">
-    <a href="{{ '/images/publications/scanpath.svg' | relative_url }}">
-      <img src="{{ '/images/publications/scanpath.svg' | relative_url }}"
-           alt="Object-Level Scanpath Prediction"
-           loading="lazy">
-    </a>
+    <img src="{{ '/images/publications/scanpath.svg' | relative_url }}"
+         alt="Object-Level Scanpath Prediction"
+         loading="lazy">
   </div>
   <div class="pub-info">
     <span class="pub-title">
