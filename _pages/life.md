@@ -17,7 +17,7 @@ Here are some memorable moments from our lab and academic life:
     <img src="/images/life/20261124.jpg">
     <div class="life-content">
       <span class="life-date">2026-11-24</span>
-      <p class="life-desc">Yu-Chiao presents CoDehaze at BMVC'26 @Lancaster, UK</p>
+      <p class="life-desc">BMVC'26 @Lancaster, UK</p>
     </div>
   </div>
   
