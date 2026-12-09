@@ -21,12 +21,14 @@ author_profile: true
 .pub-image {
   flex: 0 0 280px;
   width: 280px;
+  height: 200px;
 }
 
 .pub-image img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
 }
 
 .pub-info {
@@ -48,6 +50,7 @@ author_profile: true
     flex: none;
     width: 100%;
     max-width: 280px;
+    height: 175px;
   }
 }
 </style>
