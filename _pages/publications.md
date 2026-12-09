@@ -12,8 +12,6 @@ author_profile: true
 
 ## arXiv Preprints
 
-## arXiv Preprints
-
 * Learning to Match Latent Features for Object-Level Scanpath Prediction  
 Shih-Yao Su, I-Han Cho, Ting-Wei Lai, and **Jhih-Ciang Wu**  
 *arXiv preprint, 2026* [[paper]](https://arxiv.org/abs/2612.11060)
