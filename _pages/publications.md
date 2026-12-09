@@ -174,21 +174,74 @@ author_profile: true
   </div>
 </div>
 
-* Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery  
-Tzu-Chien Huang and **Jhih-Ciang Wu**  
-*ICME 2026* [[paper]](https://ieeexplore.ieee.org/document/11791512) <!-- (Acceptance rate = 28.89% (1101/3810)) -->
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/3D-animal_RA.svg' | relative_url }}"
+         alt="Residual adapter with offset correction for 3D animal mesh recovery"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery
+    </span><br>
+    Tzu-Chien Huang and <strong>Jhih-Ciang Wu</strong><br>
+    <em>ICME 2026</em>
+    <a href="https://ieeexplore.ieee.org/document/11791512">[paper]</a> <!-- (Acceptance rate = 28.89% (1101/3810)) -->
+  </div>
+</div>
 
-* InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing  
-Kun-Hsiang Lin, Yu-Wen Tseng, Kang-Yang Huang, **Jhih-Ciang Wu**, and Wen-Huang Cheng  
-*ACM MM 2025* [[paper]](https://dl.acm.org/doi/10.1145/3746027.3754939) [[project website]](https://kunkunlin1221.github.io/InstructFLIP/) [[code]](https://github.com/kunkunlin1221/InstructFLIP)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/FAS_InstructFLIP.svg' | relative_url }}"
+         alt="InstructFLIP vision-language model for face anti-spoofing"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing
+    </span><br>
+    Kun-Hsiang Lin, Yu-Wen Tseng, Kang-Yang Huang, <strong>Jhih-Ciang Wu</strong>, and Wen-Huang Cheng<br>
+    <em>ACM MM 2025</em>
+    <a href="https://dl.acm.org/doi/10.1145/3746027.3754939">[paper]</a>
+    <a href="https://kunkunlin1221.github.io/InstructFLIP/">[project website]</a>
+    <a href="https://github.com/kunkunlin1221/InstructFLIP">[code]</a>
+  </div>
+</div>
 
-* Flowing Crowd to Count Flows: A Self-Supervised Framework for Video Individual Counting  
-Feng-Kai Huang, Bo-Lun Huang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*ACM MM 2025* [[paper]](https://dl.acm.org/doi/10.1145/3746027.3755385) [[project website]](https://leohuang0511.github.io/vic-ssl/) [[code]](https://github.com/LeoHuang0511/VICSSL)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/VIC_SSL.svg' | relative_url }}"
+         alt="Self-supervised framework for counting individuals in video"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Flowing Crowd to Count Flows: A Self-Supervised Framework for Video Individual Counting
+    </span><br>
+    Feng-Kai Huang, Bo-Lun Huang, Li-Wu Tsao, <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>ACM MM 2025</em>
+    <a href="https://dl.acm.org/doi/10.1145/3746027.3755385">[paper]</a>
+    <a href="https://leohuang0511.github.io/vic-ssl/">[project website]</a>
+    <a href="https://github.com/LeoHuang0511/VICSSL">[code]</a>
+  </div>
+</div>
 
-* Unraveling Vanishing Point and Calibrating Tiny Objects for Semantic Scene Completion  
-Sheng-Ping Yang, Yu-Wen Tseng, Yung-Chieh Yang, I-Bin Liao, Chi-En Huang, Shen-Hsuan Liu, Yung-Hui Li, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*ICIP 2025* [[paper]](https://ieeexplore.ieee.org/document/11084569)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/SSC_VP.svg' | relative_url }}"
+         alt="Vanishing point and tiny object calibration for semantic scene completion"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Unraveling Vanishing Point and Calibrating Tiny Objects for Semantic Scene Completion
+    </span><br>
+    Sheng-Ping Yang, Yu-Wen Tseng, Yung-Chieh Yang, I-Bin Liao, Chi-En Huang,
+    Shen-Hsuan Liu, Yung-Hui Li, <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>ICIP 2025</em>
+    <a href="https://ieeexplore.ieee.org/document/11084569">[paper]</a>
+  </div>
+</div>
 
 * MonoTAKD: Teaching Assistant Knowledge Distillation for Monocular 3D Object Detection  
 Hou-I Liu, Christine Wu, Jen-Hao Cheng, Wenhao Chai, Shian-yun Wang, Gaowen Liu, Hugo Latapie, **Jhih-Ciang Wu**, Jenq-Neng Hwang, Hong-Han Shuai, and Wen-Huang Cheng  
