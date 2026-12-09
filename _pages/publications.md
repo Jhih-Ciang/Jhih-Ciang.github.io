@@ -55,7 +55,7 @@ author_profile: true
 }
 </style>
 
-## arXiv Preprints
+## Preprints
 
 <div class="pub-item">
   <div class="pub-image">
@@ -71,6 +71,23 @@ author_profile: true
     <strong>Jhih-Ciang Wu</strong><br>
     <em>arXiv preprint, 2026</em>
     <a href="https://arxiv.org/abs/2612.11060">[paper]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/3D-Reconstruction_SE3R.svg' | relative_url }}"
+         alt="SE3R framework for parameter-efficient multiview 3D reconstruction"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      SE3R: Multiview-Aware Squeeze-and-Excitation for Parameter-Efficient 3D Reconstruction
+    </span><br>
+    I-Han Cho, Shih-Yao Su, Ming-Ching Chang, and <strong>Jhih-Ciang Wu</strong><br>
+    <em>SSRN preprint, 2026</em>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7583653">[paper]</a>
+    <a href="https://github.com/max52015/se3r">[code]</a>
   </div>
 </div>
 
