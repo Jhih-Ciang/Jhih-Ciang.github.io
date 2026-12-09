@@ -419,9 +419,21 @@ author_profile: true
   </div>
 </div>
 
-* One-class Anomaly Detection via Novelty Normalization  
-**Jhih-Ciang Wu**, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu  
-*CVIU 2021* [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1077314221000709)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/AD_novelty-normalization.svg' | relative_url }}"
+         alt="Novelty normalization for one-class anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      One-class Anomaly Detection via Novelty Normalization
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
+    <em>CVIU 2021</em>
+    <a href="https://www.sciencedirect.com/science/article/abs/pii/S1077314221000709">[paper]</a>
+  </div>
+</div>
 
 * Cast Search via Two-Stream Label Propagation  
 **Jhih-Ciang Wu**, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu  
