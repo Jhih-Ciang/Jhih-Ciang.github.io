@@ -435,6 +435,18 @@ author_profile: true
   </div>
 </div>
 
-* Cast Search via Two-Stream Label Propagation  
-**Jhih-Ciang Wu**, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu  
-*ICCV Workshop 2019* [[paper]](https://openaccess.thecvf.com/content_ICCVW_2019/html/WIDER/Wu_Cast_Search_via_Two-Stream_Label_Propagation_ICCVW_2019_paper.html)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/CSP_two-stream.svg' | relative_url }}"
+         alt="Two-stream label propagation for cast search"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Cast Search via Two-Stream Label Propagation
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
+    <em>ICCV Workshop 2019</em>
+    <a href="https://openaccess.thecvf.com/content_ICCVW_2019/html/WIDER/Wu_Cast_Search_via_Two-Stream_Label_Propagation_ICCVW_2019_paper.html">[paper]</a>
+  </div>
+</div>
