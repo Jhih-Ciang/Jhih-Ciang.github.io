@@ -10,11 +10,69 @@ author_profile: true
 
 {% include base_path %}
 
+<style>
+.pub-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.pub-image {
+  flex: 0 0 200px;
+  width: 200px;
+}
+
+.pub-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pub-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pub-title {
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .pub-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pub-image {
+    flex: none;
+    width: 100%;
+    max-width: 280px;
+  }
+}
+</style>
+
+
 ## arXiv Preprints
 
-* Learning to Match Latent Features for Object-Level Scanpath Prediction  
-Shih-Yao Su, I-Han Cho, Ting-Wei Lai, and **Jhih-Ciang Wu**  
-*arXiv preprint, 2026* [[paper]](https://arxiv.org/abs/2612.11060)
+<div class="pub-item">
+  <div class="pub-image">
+    <a href="{{ '/images/publications/scanpath.svg' | relative_url }}">
+      <img src="{{ '/images/publications/scanpath.svg' | relative_url }}"
+           alt="Object-Level Scanpath Prediction"
+           loading="lazy">
+    </a>
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Learning to Match Latent Features for Object-Level Scanpath Prediction
+    </span><br>
+    Shih-Yao Su, I-Han Cho, Ting-Wei Lai, and
+    <strong>Jhih-Ciang Wu</strong><br>
+    <em>arXiv preprint, 2026</em>
+    <a href="https://arxiv.org/abs/2612.11060">[paper]</a>
+  </div>
+</div>
 
 ## Peer-reviewed Publications
 
