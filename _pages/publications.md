@@ -56,7 +56,7 @@ author_profile: true
 
 <div class="pub-item">
   <div class="pub-image">
-    <img src="{{ '/images/publications/scanpath.svg' | relative_url }}"
+    <img src="{{ '/images/publications/scanpath_ROG.svg' | relative_url }}"
          alt="Object-Level Scanpath Prediction"
          loading="lazy">
   </div>
@@ -73,9 +73,20 @@ author_profile: true
 
 ## Peer-reviewed Publications
 
-* When Consensus Hurts: Task-Balanced Consensus Subtraction for LoRA Model Merging  
-Ting-Kai Chou, I-Han Cho, Eric Wei, and **Jhih-Ciang Wu**  
-*WACV 2027*
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/lora_TBCS.svg' | relative_url }}"
+         alt="Comparison of the base merger and TBCS for LoRA model merging"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      When Consensus Hurts: Task-Balanced Consensus Subtraction for LoRA Model Merging
+    </span><br>
+    Ting-Kai Chou, I-Han Cho, Eric Wei, and <strong>Jhih-Ciang Wu</strong><br>
+    <em>WACV 2027</em>
+  </div>
+</div>
 
 * Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection  
 Jun-Ting Wu, Yuan-Chiun Lo, Chao-Yu Chen, Kuan-Hung Chen, Ming-Ching Chang, and **Jhih-Ciang Wu**  
