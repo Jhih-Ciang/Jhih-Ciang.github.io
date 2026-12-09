@@ -74,7 +74,7 @@ author_profile: true
   </div>
 </div>
 
-## Peer-reviewed Publications
+## Conference Papers
 
 <div class="pub-item">
   <div class="pub-image">
@@ -108,24 +108,6 @@ author_profile: true
     <a href="https://openaccess.thecvf.com/content/ACCV2026/supplemental/Wu_Reflect_for_Free_ACCV_2026_supplemental.pdf">[supp]</a>
     <a href="https://happylittle7.github.io/Sym3D-AD/">[project website]</a>
     <a href="https://github.com/happylittle7/Sym3D-AD">[code]</a>
-  </div>
-</div>
-
-<div class="pub-item">
-  <div class="pub-image">
-    <img src="{{ '/images/publications/VIC_DAANet.svg' | relative_url }}"
-         alt="DAANet architecture for video individual counting"
-         loading="lazy">
-  </div>
-  <div class="pub-info">
-    <span class="pub-title">
-      Density-assisted Adaptive Alignment Network for Video Individual Counting
-    </span><br>
-    Feng-Kai Huang, Kai-Jui Weng, <strong>Jhih-Ciang Wu</strong>, Yung-Hui Li,
-    Wen-Huang Cheng, and Hong-Han Shuai<br>
-    <em>ACM TIST 2026</em>
-    <a href="https://dl.acm.org/doi/10.1145/3856806">[paper]</a>
-    <a href="https://github.com/LeoHuang0511/DAANet">[code]</a>
   </div>
 </div>
 
@@ -421,22 +403,6 @@ author_profile: true
 
 <div class="pub-item">
   <div class="pub-image">
-    <img src="{{ '/images/publications/AD_novelty-normalization.svg' | relative_url }}"
-         alt="Novelty normalization for one-class anomaly detection"
-         loading="lazy">
-  </div>
-  <div class="pub-info">
-    <span class="pub-title">
-      One-class Anomaly Detection via Novelty Normalization
-    </span><br>
-    <strong>Jhih-Ciang Wu</strong>, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
-    <em>CVIU 2021</em>
-    <a href="https://www.sciencedirect.com/science/article/abs/pii/S1077314221000709">[paper]</a>
-  </div>
-</div>
-
-<div class="pub-item">
-  <div class="pub-image">
     <img src="{{ '/images/publications/CSP_two-stream.svg' | relative_url }}"
          alt="Two-stream label propagation for cast search"
          loading="lazy">
@@ -448,5 +414,41 @@ author_profile: true
     <strong>Jhih-Ciang Wu</strong>, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
     <em>ICCV Workshop 2019</em>
     <a href="https://openaccess.thecvf.com/content_ICCVW_2019/html/WIDER/Wu_Cast_Search_via_Two-Stream_Label_Propagation_ICCVW_2019_paper.html">[paper]</a>
+  </div>
+</div>
+
+## Journal Papers
+
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/VIC_DAANet.svg' | relative_url }}"
+         alt="DAANet architecture for video individual counting"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Density-assisted Adaptive Alignment Network for Video Individual Counting
+    </span><br>
+    Feng-Kai Huang, Kai-Jui Weng, <strong>Jhih-Ciang Wu</strong>, Yung-Hui Li,
+    Wen-Huang Cheng, and Hong-Han Shuai<br>
+    <em>ACM TIST 2026</em>
+    <a href="https://dl.acm.org/doi/10.1145/3856806">[paper]</a>
+    <a href="https://github.com/LeoHuang0511/DAANet">[code]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/AD_novelty-normalization.svg' | relative_url }}"
+         alt="Novelty normalization for one-class anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      One-class Anomaly Detection via Novelty Normalization
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
+    <em>CVIU 2021</em>
+    <a href="https://www.sciencedirect.com/science/article/abs/pii/S1077314221000709">[paper]</a>
   </div>
 </div>
