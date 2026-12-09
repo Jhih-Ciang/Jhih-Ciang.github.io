@@ -332,25 +332,89 @@ author_profile: true
   </div>
 </div>
 
-* Learning Efficient Interaction Anchor for HOI Detection  
-Lirong Xue, Kang-Yang Huang, Rong Chao, **Jhih-Ciang Wu**, Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng  
-*ICME 2024 Oral* [[paper]](https://ieeexplore.ieee.org/document/10687459)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/HOI_interaction-anchor.svg' | relative_url }}"
+         alt="Interaction anchors for human-object interaction detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Learning Efficient Interaction Anchor for HOI Detection
+    </span><br>
+    Lirong Xue, Kang-Yang Huang, Rong Chao, <strong>Jhih-Ciang Wu</strong>,
+    Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng<br>
+    <em>ICME 2024 Oral</em>
+    <a href="https://ieeexplore.ieee.org/document/10687459">[paper]</a>
+  </div>
+</div>
 
-* TrajFine: Predicted Trajectory Refinement for Pedestrian Trajectory Forecasting  
-Kuan-Lin Wang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*CVPR Workshop 2024* [[paper]](https://openaccess.thecvf.com/content/CVPR2024W/WAD/papers/Wang_TrajFine_Predicted_Trajectory_Refinement_for_Pedestrian_Trajectory_Forecasting_CVPRW_2024_paper.pdf)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/trajectory_TrajFine.svg' | relative_url }}"
+         alt="TrajFine refinement for pedestrian trajectory forecasting"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      TrajFine: Predicted Trajectory Refinement for Pedestrian Trajectory Forecasting
+    </span><br>
+    Kuan-Lin Wang, Li-Wu Tsao, <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>CVPR Workshop 2024</em>
+    <a href="https://openaccess.thecvf.com/content/CVPR2024W/WAD/papers/Wang_TrajFine_Predicted_Trajectory_Refinement_for_Pedestrian_Trajectory_Forecasting_CVPRW_2024_paper.pdf">[paper]</a>
+  </div>
+</div>
 
-* Contrastive Feature Decoupling for Weakly-supervised Disease Detection  
-**Jhih-Ciang Wu**, Ding-Jie Chen, and Chiou-Shann Fuh  
-*MICCAI 2023* Early Accept (top 14%) [[paper]](https://link.springer.com/content/pdf/10.1007/978-3-031-43904-9_25.pdf?pdf=inline%20link)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/disease-detection_CFD.svg' | relative_url }}"
+         alt="Contrastive feature decoupling for weakly supervised disease detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Contrastive Feature Decoupling for Weakly-supervised Disease Detection
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>, Ding-Jie Chen, and Chiou-Shann Fuh<br>
+    <em>MICCAI 2023</em> Early Accept (top 14%)
+    <a href="https://link.springer.com/content/pdf/10.1007/978-3-031-43904-9_25.pdf?pdf=inline%20link">[paper]</a>
+  </div>
+</div>
 
-* Self-Supervised Sparse Representation for Video Anomaly Detection  
-**Jhih-Ciang Wu**\*, He-Yen Hsieh\*, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
-*ECCV 2022* \*Equal contribution [[paper]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727.pdf) [[supp]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727-supp.pdf) [[code]](https://github.com/louisYen/S3R)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/VAD_S3R.svg' | relative_url }}"
+         alt="S3R framework for video anomaly detection using self-supervised sparse representation"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Self-Supervised Sparse Representation for Video Anomaly Detection
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>*, He-Yen Hsieh*, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
+    <em>ECCV 2022</em> *Equal contribution
+    <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727.pdf">[paper]</a>
+    <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727-supp.pdf">[supp]</a>
+    <a href="https://github.com/louisYen/S3R">[code]</a>
+  </div>
+</div>
 
-* Learning Unsupervised Metaformer for Anomaly Detection  
-**Jhih-Ciang Wu**, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
-*ICCV 2021* [[paper]](https://openaccess.thecvf.com/content/ICCV2021/papers/Wu_Learning_Unsupervised_Metaformer_for_Anomaly_Detection_ICCV_2021_paper.pdf) [[supp]](https://openaccess.thecvf.com/content/ICCV2021/supplemental/Wu_Learning_Unsupervised_Metaformer_ICCV_2021_supplemental.pdf)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/AD_Metaformer.svg' | relative_url }}"
+         alt="Unsupervised Metaformer for anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Learning Unsupervised Metaformer for Anomaly Detection
+    </span><br>
+    <strong>Jhih-Ciang Wu</strong>, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu<br>
+    <em>ICCV 2021</em>
+    <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Wu_Learning_Unsupervised_Metaformer_for_Anomaly_Detection_ICCV_2021_paper.pdf">[paper]</a>
+    <a href="https://openaccess.thecvf.com/content/ICCV2021/supplemental/Wu_Learning_Unsupervised_Metaformer_ICCV_2021_supplemental.pdf">[supp]</a>
+  </div>
+</div>
 
 * One-class Anomaly Detection via Novelty Normalization  
 **Jhih-Ciang Wu**, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu  
