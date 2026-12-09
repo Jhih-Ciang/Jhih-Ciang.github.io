@@ -88,13 +88,43 @@ author_profile: true
   </div>
 </div>
 
-* Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection  
-Jun-Ting Wu, Yuan-Chiun Lo, Chao-Yu Chen, Kuan-Hung Chen, Ming-Ching Chang, and **Jhih-Ciang Wu**  
-*ACCV 2026* [[paper]](https://openaccess.thecvf.com/content/ACCV2026/papers/Wu_Reflect_for_Free_Symmetry_for_Training-Free_Point_Cloud_3D_Anomaly_ACCV_2026_paper.pdf) [[supp]](https://openaccess.thecvf.com/content/ACCV2026/supplemental/Wu_Reflect_for_Free_ACCV_2026_supplemental.pdf) [[project website]](https://happylittle7.github.io/Sym3D-AD/) [[code]](https://github.com/happylittle7/Sym3D-AD)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/3DAD_Sym3D-AD.svg' | relative_url }}"
+         alt="Sym3D-AD: symmetry for training-free point cloud anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection
+    </span><br>
+    Jun-Ting Wu, Yuan-Chiun Lo, Chao-Yu Chen, Kuan-Hung Chen, Ming-Ching Chang,
+    and <strong>Jhih-Ciang Wu</strong><br>
+    <em>ACCV 2026</em>
+    <a href="https://openaccess.thecvf.com/content/ACCV2026/papers/Wu_Reflect_for_Free_Symmetry_for_Training-Free_Point_Cloud_3D_Anomaly_ACCV_2026_paper.pdf">[paper]</a>
+    <a href="https://openaccess.thecvf.com/content/ACCV2026/supplemental/Wu_Reflect_for_Free_ACCV_2026_supplemental.pdf">[supp]</a>
+    <a href="https://happylittle7.github.io/Sym3D-AD/">[project website]</a>
+    <a href="https://github.com/happylittle7/Sym3D-AD">[code]</a>
+  </div>
+</div>
 
-* Density-assisted Adaptive Alignment Network for Video Individual Counting  
-Feng-Kai Huang, Kai-Jui Weng, **Jhih-Ciang Wu**, Yung-Hui Li, Wen-Huang Cheng, and Hong-Han Shuai  
-*ACM TIST 2026* [[paper]](https://dl.acm.org/doi/10.1145/3856806) [[code]](https://github.com/LeoHuang0511/DAANet)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/VIC_DAANet.svg' | relative_url }}"
+         alt="DAANet architecture for video individual counting"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Density-assisted Adaptive Alignment Network for Video Individual Counting
+    </span><br>
+    Feng-Kai Huang, Kai-Jui Weng, <strong>Jhih-Ciang Wu</strong>, Yung-Hui Li,
+    Wen-Huang Cheng, and Hong-Han Shuai<br>
+    <em>ACM TIST 2026</em>
+    <a href="https://dl.acm.org/doi/10.1145/3856806">[paper]</a>
+    <a href="https://github.com/LeoHuang0511/DAANet">[code]</a>
+  </div>
+</div>
 
 * CoDehaze: Color-Driven Diffusion with Structured Haze Guidance for Image Dehazing  
 Yu-Chiao Cheng\*, Chia-Hsin Chang\*, Chiou-Shann Fuh, and **Jhih-Ciang Wu**  
