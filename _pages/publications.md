@@ -126,17 +126,53 @@ author_profile: true
   </div>
 </div>
 
-* CoDehaze: Color-Driven Diffusion with Structured Haze Guidance for Image Dehazing  
-Yu-Chiao Cheng\*, Chia-Hsin Chang\*, Chiou-Shann Fuh, and **Jhih-Ciang Wu**  
-*BMVC 2026* \*Equal contribution [[code]](https://github.com/u-chow/CoDehaze) <!-- (Acceptance rate = 27.9% (404/1448)) -->
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/dehaze_CoDehaze.svg' | relative_url }}"
+         alt="CoDehaze illustration for image dehazing"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      CoDehaze: Color-Driven Diffusion with Structured Haze Guidance for Image Dehazing
+    </span><br>
+    Yu-Chiao Cheng*, Chia-Hsin Chang*, Chiou-Shann Fuh, and <strong>Jhih-Ciang Wu</strong><br>
+    <em>BMVC 2026</em> *Equal contribution
+    <a href="https://github.com/u-chow/CoDehaze">[code]</a> <!-- (Acceptance rate = 27.9% (404/1448)) -->
+  </div>
+</div>
 
-* GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment  
-Shang-Fu Chen, **Jhih-Ciang Wu**, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung Hua  
-*BMVC 2026* [[paper]](https://arxiv.org/pdf/2608.26724) <!-- (Acceptance rate = 27.9% (404/1448)) -->
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/MVAD_GeoMAD.svg' | relative_url }}"
+         alt="GeoMAD architecture for geometry-aware multi-view anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment
+    </span><br>
+    Shang-Fu Chen, <strong>Jhih-Ciang Wu</strong>, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung Hua<br>
+    <em>BMVC 2026</em>
+    <a href="https://arxiv.org/pdf/2608.26724">[paper]</a> <!-- (Acceptance rate = 27.9% (404/1448)) -->
+  </div>
+</div>
 
-* See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection  
-Shang-Fu Chen, Kuan-Chuan Peng, **Jhih-Ciang Wu**, Wen-Huang Cheng, and Kailung Hua  
-*ACM MM 2026* [[paper]](https://dl.acm.org/doi/10.1145/3767308.3835123)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/MVAD_GLAD.svg' | relative_url }}"
+         alt="Comparison of unrestricted multi-view fusion and GLAD fusion with gated attention"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection
+    </span><br>
+    Shang-Fu Chen, Kuan-Chuan Peng, <strong>Jhih-Ciang Wu</strong>, Wen-Huang Cheng, and Kailung Hua<br>
+    <em>ACM MM 2026</em>
+    <a href="https://dl.acm.org/doi/10.1145/3767308.3835123">[paper]</a>
+  </div>
+</div>
 
 * Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery  
 Tzu-Chien Huang and **Jhih-Ciang Wu**  
