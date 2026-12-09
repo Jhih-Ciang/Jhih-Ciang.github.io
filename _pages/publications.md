@@ -10,68 +10,78 @@ author_profile: true
 
 {% include base_path %}
 
+## arXiv Preprints
+
+## arXiv Preprints
+
+* Learning to Match Latent Features for Object-Level Scanpath Prediction  
+Shih-Yao Su, I-Han Cho, Ting-Wei Lai, and **Jhih-Ciang Wu**  
+*arXiv preprint, 2026* [[paper]](https://arxiv.org/abs/2612.11060)
+
+## Peer-reviewed Publications
+
 * When Consensus Hurts: Task-Balanced Consensus Subtraction for LoRA Model Merging  
-Ting-Kai Chou, I-Han Cho, Eric Wei, and **Jhih-Ciang Wu**   
+Ting-Kai Chou, I-Han Cho, Eric Wei, and **Jhih-Ciang Wu**  
 *WACV 2027*
 
 * Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection  
-Jun-Ting Wu, Yuan-Chiun Lo, Chao-Yu Chen, Kuan-Hung Chen, Ming-Ching Chang, and **Jhih-Ciang Wu**   
-*ACCV 2026* [[code]](https://github.com/happylittle7/Sym3D-AD)
+Jun-Ting Wu, Yuan-Chiun Lo, Chao-Yu Chen, Kuan-Hung Chen, Ming-Ching Chang, and **Jhih-Ciang Wu**  
+*ACCV 2026* [[paper]](https://openaccess.thecvf.com/content/ACCV2026/papers/Wu_Reflect_for_Free_Symmetry_for_Training-Free_Point_Cloud_3D_Anomaly_ACCV_2026_paper.pdf) [[supp]](https://openaccess.thecvf.com/content/ACCV2026/supplemental/Wu_Reflect_for_Free_ACCV_2026_supplemental.pdf) [[project website]](https://happylittle7.github.io/Sym3D-AD/) [[code]](https://github.com/happylittle7/Sym3D-AD)
 
 * Density-assisted Adaptive Alignment Network for Video Individual Counting  
-Feng-Kai Huang, Kai-Jui Weng, **Jhih-Ciang Wu**, Yung-Hui Li, Wen-Huang Cheng, and Hong-Han Shuai   
-*ACM TIST 2026* [[paper]](https://dl.acm.org/doi/10.1145/3856806) [[code]](https://github.com/LeoHuang0511/DAANet) 
+Feng-Kai Huang, Kai-Jui Weng, **Jhih-Ciang Wu**, Yung-Hui Li, Wen-Huang Cheng, and Hong-Han Shuai  
+*ACM TIST 2026* [[paper]](https://dl.acm.org/doi/10.1145/3856806) [[code]](https://github.com/LeoHuang0511/DAANet)
 
 * CoDehaze: Color-Driven Diffusion with Structured Haze Guidance for Image Dehazing  
-Yu-Chiao Cheng\*, Chia-Hsin Chang\*, Chiou-Shann Fuh, and **Jhih-Ciang Wu**    
-*BMVC 2026* *equal contribution [[code]](https://github.com/u-chow/CoDehaze) <!-- (Accepting rate = 27.9% (404/1448)) -->
+Yu-Chiao Cheng\*, Chia-Hsin Chang\*, Chiou-Shann Fuh, and **Jhih-Ciang Wu**  
+*BMVC 2026* \*Equal contribution [[code]](https://github.com/u-chow/CoDehaze) <!-- (Acceptance rate = 27.9% (404/1448)) -->
 
 * GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment  
-Shang-Fu Chen, **Jhih-Ciang Wu**, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung Hua    
-*BMVC 2026* [[paper]](https://arxiv.org/pdf/2608.26724) <!-- (Accepting rate = 27.9% (404/1448)) -->
+Shang-Fu Chen, **Jhih-Ciang Wu**, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung Hua  
+*BMVC 2026* [[paper]](https://arxiv.org/pdf/2608.26724) <!-- (Acceptance rate = 27.9% (404/1448)) -->
 
 * See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection  
-Shang-Fu Chen, Kuan-Chuan Peng, **Jhih-Ciang Wu**, Wen-Huang Cheng, and Kailung Hua    
+Shang-Fu Chen, Kuan-Chuan Peng, **Jhih-Ciang Wu**, Wen-Huang Cheng, and Kailung Hua  
 *ACM MM 2026* [[paper]](https://dl.acm.org/doi/10.1145/3767308.3835123)
 
 * Residual Adapter with Offset Correction for Accurate 3D Animal Mesh Recovery  
-Tzu-Chien Huang and **Jhih-Ciang Wu**   
-*ICME 2026* [[paper]](https://ieeexplore.ieee.org/document/11791512) <!-- (Accepting rate = 28.89% (1101/3810)) -->
+Tzu-Chien Huang and **Jhih-Ciang Wu**  
+*ICME 2026* [[paper]](https://ieeexplore.ieee.org/document/11791512) <!-- (Acceptance rate = 28.89% (1101/3810)) -->
 
-* InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing    
-Kun-Hsiang Lin, Yu-Wen Tseng, Kang-Yang Huang, **Jhih-Ciang Wu**, and Wen-Huang Cheng   
-*ACM MM 2025* [[paper]](https://dl.acm.org/doi/10.1145/3746027.3754939) [[project website]](https://kunkunlin1221.github.io/InstructFLIP/) [[code]](https://github.com/kunkunlin1221/InstructFLIP )
+* InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing  
+Kun-Hsiang Lin, Yu-Wen Tseng, Kang-Yang Huang, **Jhih-Ciang Wu**, and Wen-Huang Cheng  
+*ACM MM 2025* [[paper]](https://dl.acm.org/doi/10.1145/3746027.3754939) [[project website]](https://kunkunlin1221.github.io/InstructFLIP/) [[code]](https://github.com/kunkunlin1221/InstructFLIP)
 
 * Flowing Crowd to Count Flows: A Self-Supervised Framework for Video Individual Counting  
-Feng-Kai Huang, Bo-Lun Huang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng   
+Feng-Kai Huang, Bo-Lun Huang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
 *ACM MM 2025* [[paper]](https://dl.acm.org/doi/10.1145/3746027.3755385) [[project website]](https://leohuang0511.github.io/vic-ssl/) [[code]](https://github.com/LeoHuang0511/VICSSL)
 
 * Unraveling Vanishing Point and Calibrating Tiny Objects for Semantic Scene Completion  
-Sheng-Ping Yang, Yu-Wen Tseng, Yung-Chieh Yang, I-Bin Liao, Chi-En Huang, Shen-Hsuan Liu, Yung-Hui Li, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng   
-*ICIP 2025* [[paper]](https://ieeexplore.ieee.org/document/11084569) 
+Sheng-Ping Yang, Yu-Wen Tseng, Yung-Chieh Yang, I-Bin Liao, Chi-En Huang, Shen-Hsuan Liu, Yung-Hui Li, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
+*ICIP 2025* [[paper]](https://ieeexplore.ieee.org/document/11084569)
 
 * MonoTAKD: Teaching Assistant Knowledge Distillation for Monocular 3D Object Detection  
-Hou-I Liu, Christine Wu, Jen-Hao Cheng, Wenhao Chai, Shian-yun Wang, Gaowen Liu, Hugo Latapie, **Jhih-Ciang Wu**, Jenq-Neng Hwang, Hong-Han Shuai, and Wen-Huang Cheng   
+Hou-I Liu, Christine Wu, Jen-Hao Cheng, Wenhao Chai, Shian-yun Wang, Gaowen Liu, Hugo Latapie, **Jhih-Ciang Wu**, Jenq-Neng Hwang, Hong-Han Shuai, and Wen-Huang Cheng  
 *CVPR 2025* [[paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_MonoTAKD_Teaching_Assistant_Knowledge_Distillation_for_Monocular_3D_Object_Detection_CVPR_2025_paper.pdf) [[code]](https://github.com/hoiliu-0801/MonoTAKD)
 
 * Memory-augmented Re-completion for 3D Semantic Scene Completion  
-Yu-Wen Tseng, Sheng-Ping Yang, **Jhih-Ciang Wu**, I-Bin Liao, Yung-Hui Li, Hong-Han Shuai, and Wen-Huang Cheng   
+Yu-Wen Tseng, Sheng-Ping Yang, **Jhih-Ciang Wu**, I-Bin Liao, Yung-Hui Li, Hong-Han Shuai, and Wen-Huang Cheng  
 *AAAI 2025* [[paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32801) [[code]](https://github.com/ywtseng0226/MARE)
 
 * ReCorD: Reasoning and Correcting Diffusion for HOI Generation  
-Jian-Yu Jiang-Lin\*, Kang-Yang Huang\*, Ling Lo, Yi-Ning Huang, Terence Lin, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng   
-*ACM MM 2024* *equal contribution [[paper]](https://dl.acm.org/doi/10.1145/3664647.3680936) [[project website]](https://alberthkyhky.github.io/ReCorD/) [[code]](https://github.com/j1anglin/ReCorD)
+Jian-Yu Jiang-Lin\*, Kang-Yang Huang\*, Ling Lo, Yi-Ning Huang, Terence Lin, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
+*ACM MM 2024* \*Equal contribution [[paper]](https://dl.acm.org/doi/10.1145/3664647.3680936) [[project website]](https://alberthkyhky.github.io/ReCorD/) [[code]](https://github.com/j1anglin/ReCorD)
 
 * TrajPrompt: Aligning Color Trajectory with Vision-Language Representations  
-Li-Wu Tsao, Hao-Tang Tsui, Yu Rou Tuan, Pei-Chi Chen, Kuan-Lin Wang, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng   
-*ECCV 2024* [[paper]](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05758.pdf) [[project website]](https://trajprompt.github.io/) 
+Li-Wu Tsao, Hao-Tang Tsui, Yu Rou Tuan, Pei-Chi Chen, Kuan-Lin Wang, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
+*ECCV 2024* [[paper]](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05758.pdf) [[project website]](https://trajprompt.github.io/)
 
 * Dual Memory-guided Probabilistic Model for Weakly-supervised Anomaly Detection  
-Hsiu-Hua Chou , Ruyi Xu , Kang-Yang Huang , **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng   
+Hsiu-Hua Chou, Ruyi Xu, Kang-Yang Huang, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
 *IJCAI Workshop 2024* [[paper]](https://link.springer.com/book/9789819790029)
 
 * Learning Efficient Interaction Anchor for HOI Detection  
-Lirong Xue, Kang-Yang Huang, Rong Chao, **Jhih-Ciang Wu**, Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng   
+Lirong Xue, Kang-Yang Huang, Rong Chao, **Jhih-Ciang Wu**, Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng  
 *ICME 2024 Oral* [[paper]](https://ieeexplore.ieee.org/document/10687459)
 
 * TrajFine: Predicted Trajectory Refinement for Pedestrian Trajectory Forecasting  
@@ -79,25 +89,21 @@ Kuan-Lin Wang, Li-Wu Tsao, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Chen
 *CVPR Workshop 2024* [[paper]](https://openaccess.thecvf.com/content/CVPR2024W/WAD/papers/Wang_TrajFine_Predicted_Trajectory_Refinement_for_Pedestrian_Trajectory_Forecasting_CVPRW_2024_paper.pdf)
 
 * Contrastive Feature Decoupling for Weakly-supervised Disease Detection  
- **Jhih-Ciang Wu**, Ding-Jie Chen, and Chiou-Shann Fuh  
+**Jhih-Ciang Wu**, Ding-Jie Chen, and Chiou-Shann Fuh  
 *MICCAI 2023* Early Accept (top 14%) [[paper]](https://link.springer.com/content/pdf/10.1007/978-3-031-43904-9_25.pdf?pdf=inline%20link)
 
 * Self-Supervised Sparse Representation for Video Anomaly Detection  
- **Jhih-Ciang Wu**\*, He-Yen Hsieh\*, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
-*ECCV 2022* *equal contribution [[paper]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727.pdf) [[supp]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727-supp.pdf) [[code]](https://github.com/louisYen/S3R)
+**Jhih-Ciang Wu**\*, He-Yen Hsieh\*, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
+*ECCV 2022* \*Equal contribution [[paper]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727.pdf) [[supp]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730727-supp.pdf) [[code]](https://github.com/louisYen/S3R)
 
 * Learning Unsupervised Metaformer for Anomaly Detection  
- **Jhih-Ciang Wu**, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
+**Jhih-Ciang Wu**, Ding-Jie Chen, Chiou-Shann Fuh, and Tyng-Luh Liu  
 *ICCV 2021* [[paper]](https://openaccess.thecvf.com/content/ICCV2021/papers/Wu_Learning_Unsupervised_Metaformer_for_Anomaly_Detection_ICCV_2021_paper.pdf) [[supp]](https://openaccess.thecvf.com/content/ICCV2021/supplemental/Wu_Learning_Unsupervised_Metaformer_ICCV_2021_supplemental.pdf)
 
 * One-class Anomaly Detection via Novelty Normalization  
- **Jhih-Ciang Wu**, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu  
+**Jhih-Ciang Wu**, Sherman Lu, Chiou-Shann Fuh, and Tyng-Luh Liu  
 *CVIU 2021* [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1077314221000709)
 
 * Cast Search via Two-Stream Label Propagation  
- **Jhih-Ciang Wu**, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu  
+**Jhih-Ciang Wu**, Bing-Jhang Lin, Bing-Yuan Zeng, Li-Chen Fu, Chiou-Shann Fuh, and Tyng-Luh Liu  
 *ICCV Workshop 2019* [[paper]](https://openaccess.thecvf.com/content_ICCVW_2019/html/WIDER/Wu_Cast_Search_via_Two-Stream_Label_Propagation_ICCVW_2019_paper.html)
-
-
-
-
