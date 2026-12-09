@@ -243,25 +243,94 @@ author_profile: true
   </div>
 </div>
 
-* MonoTAKD: Teaching Assistant Knowledge Distillation for Monocular 3D Object Detection  
-Hou-I Liu, Christine Wu, Jen-Hao Cheng, Wenhao Chai, Shian-yun Wang, Gaowen Liu, Hugo Latapie, **Jhih-Ciang Wu**, Jenq-Neng Hwang, Hong-Han Shuai, and Wen-Huang Cheng  
-*CVPR 2025* [[paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_MonoTAKD_Teaching_Assistant_Knowledge_Distillation_for_Monocular_3D_Object_Detection_CVPR_2025_paper.pdf) [[code]](https://github.com/hoiliu-0801/MonoTAKD)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/Mono3D_MonoTAKD.svg' | relative_url }}"
+         alt="MonoTAKD knowledge distillation for monocular 3D object detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      MonoTAKD: Teaching Assistant Knowledge Distillation for Monocular 3D Object Detection
+    </span><br>
+    Hou-I Liu, Christine Wu, Jen-Hao Cheng, Wenhao Chai, Shian-yun Wang, Gaowen Liu,
+    Hugo Latapie, <strong>Jhih-Ciang Wu</strong>, Jenq-Neng Hwang, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>CVPR 2025</em>
+    <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_MonoTAKD_Teaching_Assistant_Knowledge_Distillation_for_Monocular_3D_Object_Detection_CVPR_2025_paper.pdf">[paper]</a>
+    <a href="https://github.com/hoiliu-0801/MonoTAKD">[code]</a>
+  </div>
+</div>
 
-* Memory-augmented Re-completion for 3D Semantic Scene Completion  
-Yu-Wen Tseng, Sheng-Ping Yang, **Jhih-Ciang Wu**, I-Bin Liao, Yung-Hui Li, Hong-Han Shuai, and Wen-Huang Cheng  
-*AAAI 2025* [[paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32801) [[code]](https://github.com/ywtseng0226/MARE)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/SSC_MARE.svg' | relative_url }}"
+         alt="MARE memory-augmented framework for 3D semantic scene completion"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Memory-augmented Re-completion for 3D Semantic Scene Completion
+    </span><br>
+    Yu-Wen Tseng, Sheng-Ping Yang, <strong>Jhih-Ciang Wu</strong>, I-Bin Liao,
+    Yung-Hui Li, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>AAAI 2025</em>
+    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32801">[paper]</a>
+    <a href="https://github.com/ywtseng0226/MARE">[code]</a>
+  </div>
+</div>
 
-* ReCorD: Reasoning and Correcting Diffusion for HOI Generation  
-Jian-Yu Jiang-Lin\*, Kang-Yang Huang\*, Ling Lo, Yi-Ning Huang, Terence Lin, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*ACM MM 2024* \*Equal contribution [[paper]](https://dl.acm.org/doi/10.1145/3664647.3680936) [[project website]](https://alberthkyhky.github.io/ReCorD/) [[code]](https://github.com/j1anglin/ReCorD)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/HOI-generation_ReCorD.svg' | relative_url }}"
+         alt="ReCorD diffusion framework for generating human–object interactions"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      ReCorD: Reasoning and Correcting Diffusion for HOI Generation
+    </span><br>
+    Jian-Yu Jiang-Lin*, Kang-Yang Huang*, Ling Lo, Yi-Ning Huang, Terence Lin,
+    <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>ACM MM 2024</em> *Equal contribution
+    <a href="https://dl.acm.org/doi/10.1145/3664647.3680936">[paper]</a>
+    <a href="https://alberthkyhky.github.io/ReCorD/">[project website]</a>
+    <a href="https://github.com/j1anglin/ReCorD">[code]</a>
+  </div>
+</div>
 
-* TrajPrompt: Aligning Color Trajectory with Vision-Language Representations  
-Li-Wu Tsao, Hao-Tang Tsui, Yu Rou Tuan, Pei-Chi Chen, Kuan-Lin Wang, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*ECCV 2024* [[paper]](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05758.pdf) [[project website]](https://trajprompt.github.io/)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/Trajectory_TrajPrompt.svg' | relative_url }}"
+         alt="TrajPrompt aligns color trajectories with vision-language representations"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      TrajPrompt: Aligning Color Trajectory with Vision-Language Representations
+    </span><br>
+    Li-Wu Tsao, Hao-Tang Tsui, Yu Rou Tuan, Pei-Chi Chen, Kuan-Lin Wang,
+    <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>ECCV 2024</em>
+    <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05758.pdf">[paper]</a>
+    <a href="https://trajprompt.github.io/">[project website]</a>
+  </div>
+</div>
 
-* Dual Memory-guided Probabilistic Model for Weakly-supervised Anomaly Detection  
-Hsiu-Hua Chou, Ruyi Xu, Kang-Yang Huang, **Jhih-Ciang Wu**, Hong-Han Shuai, and Wen-Huang Cheng  
-*IJCAI Workshop 2024* [[paper]](https://link.springer.com/book/9789819790029)
+<div class="pub-item">
+  <div class="pub-image">
+    <img src="{{ '/images/publications/wAD_DMPM.svg' | relative_url }}"
+         alt="Dual memory-guided probabilistic model for weakly supervised anomaly detection"
+         loading="lazy">
+  </div>
+  <div class="pub-info">
+    <span class="pub-title">
+      Dual Memory-guided Probabilistic Model for Weakly-supervised Anomaly Detection
+    </span><br>
+    Hsiu-Hua Chou, Ruyi Xu, Kang-Yang Huang, <strong>Jhih-Ciang Wu</strong>, Hong-Han Shuai, and Wen-Huang Cheng<br>
+    <em>IJCAI Workshop 2024</em>
+    <a href="https://link.springer.com/book/9789819790029">[paper]</a>
+  </div>
+</div>
 
 * Learning Efficient Interaction Anchor for HOI Detection  
 Lirong Xue, Kang-Yang Huang, Rong Chao, **Jhih-Ciang Wu**, Hong-Han Shuai, Yung-Hui Li, and Wen-Huang Cheng  
