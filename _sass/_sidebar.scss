@@ -113,12 +113,15 @@
 
   @include breakpoint($large) {
     margin-top: 10px;
-    margin-bottom: 18px;
   }
 }
 .sidebar .author__name {
   font-family: $sans-serif;
   font-size: $type-size-5;
+
+  @include breakpoint($large) {
+    margin-bottom: 14px;
+  }
 }
 
 .author__bio {
