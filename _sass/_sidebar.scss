@@ -116,12 +116,26 @@
   }
 }
 .sidebar .author__name {
-  font-family: $sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: $type-size-5;
+  line-height: 1.15;
 
   @include breakpoint($large) {
+    font-size: 0.94em;
+    letter-spacing: -0.015em;
     margin-bottom: 14px;
   }
+}
+
+.author__name-zh {
+  display: block;
+  margin-top: 0.45em;
+  color: #53616b;
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
 }
 
 .author__bio {
@@ -179,8 +193,9 @@
     display: block;
     position: relative;
     margin: 0;
-    padding: 0;
+    padding: 8px 0 0;
     border: 0;
+    border-top: 1px solid $border-color;
     background: transparent;
     box-shadow: none;
   }
@@ -223,17 +238,29 @@
     white-space: nowrap;
   }
 
+  .author__location,
   a {
-    display: block;
-    margin-bottom: 5px;
-    padding-right: 5px;
-    padding-top: 2px;
-    padding-bottom: 2px;
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+    padding: 4px 5px 4px 0;
+  }
+
+  i {
+    flex: 0 0 1.25em;
+    text-align: center;
+  }
+
+  .author__location {
+    color: #53616b;
+  }
+
+  a {
     color: inherit;
-    font-size: $type-size-5;
     text-decoration: none;
 
-    &:hover {
+    &:hover,
+    &:focus-visible {
       text-decoration: underline;
     }
   }

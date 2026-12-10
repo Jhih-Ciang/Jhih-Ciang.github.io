@@ -10,6 +10,7 @@ timezone: "Asia/Taipei"
 
 author:
   name: "Jhih-Ciang Wu"
+  name_zh: "吳志強"
   avatar: "lab/profile.png"
   location: "Taipei, Taiwan"
   googlescholar: "https://scholar.google.com/citations?user=wy-9Kq8AAAAJ"
