@@ -6,6 +6,7 @@ author_profile: true
 photos:
   - date: "2026-12-17"
     image: "20261217.jpg"
+    position: "5% center"
     alt: "ACCV 2026 in Osaka, Japan"
     caption: "ACCV'26 @Osaka, Japan"
 
@@ -94,7 +95,9 @@ Here are some memorable moments from our lab and academic life:
   {% for photo in photos %}
   <div class="life-card">
     <img src="{{ photo.image | prepend: '/images/life/' | relative_url }}"
-         alt="{{ photo.alt | escape }}"{% if forloop.index > 2 %} loading="lazy"{% endif %} decoding="async">
+         alt="{{ photo.alt | escape }}"
+         {% if photo.position %}style="object-position: {{ photo.position | escape }};"{% endif %}
+         {% if forloop.index > 2 %}loading="lazy"{% endif %} decoding="async">
     <div class="life-content">
       <span class="life-date">{{ photo.date }}</span>
       <p class="life-desc">{{ photo.caption | escape }}</p>
