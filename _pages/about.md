@@ -13,10 +13,8 @@ I am currently an Assistant Professor at the Department of Computer Science and 
 
 My research interests encompass **computer vision**, **machine learning**, **multimedia**, and **artificial intelligence**, with a strong enthusiasm for developing innovative solutions for real-world challenges. I am dedicated to mentoring highly motivated students and fostering their growth in research. Additionally, I am open to potential collaborations and welcome opportunities to work on impactful research projects. If you are interested in collaboration (both academic and industrial), feel free to reach out.
 
-
-
-
-📩 *jcwu (at) csie (dot) ntnu (dot) edu (dot) tw*
+📩 *{{ site.author.email_user }} (at) {{ site.author.email_domain | replace: '.', ' (dot) ' }}*
+{: #contact}
 
 <!--📢 MS position for 2026 is still open (multiple positions available). Please email me with your resume if you would like to work under my supervision.  -->
 

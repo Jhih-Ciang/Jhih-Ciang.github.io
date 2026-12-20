@@ -1,0 +1,15 @@
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+  <h2 id="contact-title" tabindex="-1" autofocus>Contact Me</h2>
+  <section class="contact-dialog__notice">
+    <h3>Prospective international students</h3>
+    <p>Please contact me <strong>only after NTNU officially admits you</strong>. Include <strong class="contact-dialog__keyword">[NTNU-Admitted]</strong> in the subject line.</p>
+    <p>I do not provide pre-admission evaluations, supervision confirmations, willingness letters, or acceptance letters.</p>
+  </section>
+  <h3>Other inquiries</h3>
+  <p>Feel free to email me about research collaborations or other topics.</p>
+  <form method="dialog">
+    <button class="btn btn--inverse" value="cancel">Cancel</button>
+    <button class="btn" value="email"><i class="fas fa-envelope" aria-hidden="true"></i> Continue to Email</button>
+  </form>
+</dialog>
+<script defer src="{{ '/assets/js/contact.js' | relative_url }}"></script>

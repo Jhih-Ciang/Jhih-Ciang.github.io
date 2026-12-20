@@ -265,3 +265,89 @@
     }
   }
 }
+
+// Keep the homepage contact link reachable without the mobile menu script.
+.no-js .author__urls-wrapper {
+  > button { display: none; }
+  .author__urls {
+    display: block;
+    position: static;
+    box-shadow: none;
+    &:before, &:after { display: none; }
+  }
+}
+
+.contact-dialog {
+  width: calc(100% - 2rem);
+  max-width: 31rem;
+  padding: 1.4em;
+  border: 0;
+  border-radius: 12px;
+  color: $text-color;
+  box-shadow: 0 18px 60px rgba(20, 35, 48, 0.22);
+  overscroll-behavior: contain;
+
+  &:not([open]) { display: none; }
+  &::backdrop { background: rgba(22, 35, 46, 0.48); }
+
+  h2 {
+    margin: 0 0 0.7em;
+    font: bold 1.5em/1.2 $serif;
+    color: #243b4a;
+    // The heading receives initial focus for screen readers.
+    &:focus { outline: none; }
+  }
+
+  &__keyword { white-space: nowrap; }
+
+  h3 { margin: 0; }
+  p {
+    font-size: 0.92em;
+    margin: 0.5em 0 0;
+  }
+
+  &__notice {
+    margin-bottom: 1.2em;
+    padding: 1em;
+    border-left: 3px solid #346785;
+    background: #f1f6fa;
+    color: #243b4a;
+  }
+
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.6em;
+    margin: 1.4em 0 0;
+  }
+
+  .btn {
+    min-height: 44px;
+    margin: 0;
+    font-size: 0.9em;
+    &:focus-visible { outline: 2px solid #265675; outline-offset: 2px; }
+  }
+
+  .btn--inverse:not(:hover) { color: $dark-gray !important; }
+
+  .btn[value="email"] {
+    background: #265675;
+    &:hover { background: #193e56; }
+  }
+
+  @media (max-width: 26em) {
+    padding: 1em;
+    .btn {
+      flex: 1 0 auto;
+      padding: 0.5em 0.6em;
+    }
+  }
+
+  @media (max-height: 35em) {
+    padding: 0.85em;
+    h2 { margin-bottom: 0.4em; }
+    &__notice { padding: 0.7em; margin-bottom: 0.8em; }
+    form { margin-top: 0.8em; }
+  }
+}

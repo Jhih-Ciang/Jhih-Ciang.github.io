@@ -14,7 +14,8 @@ author:
   avatar: "lab/profile.png"
   location: "Taipei, Taiwan"
   googlescholar: "https://scholar.google.com/citations?user=wy-9Kq8AAAAJ"
-  email: "jcwu@csie.ntnu.edu.tw"
+  email_user: "jcwu"
+  email_domain: "csie.ntnu.edu.tw"
   orcid: "https://orcid.org/0000-0003-4071-3980"
   DBLP: "https://dblp.org/pid/260/2877.html"
 
