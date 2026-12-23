@@ -105,6 +105,8 @@ author_profile: true
     </span><br>
     Ting-Kai Chou, I-Han Cho, Eric Wei, and <strong>Jhih-Ciang Wu</strong><br>
     <em>WACV 2027</em>
+    <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Chou_When_Consensus_Hurts_Task-Balanced_Consensus_Subtraction_for_LoRA_Model_Merging_WACV_2027_paper.pdf">[paper]</a>
+    <a href="https://openaccess.thecvf.com/content/WACV2027/supplemental/Chou_When_Consensus_Hurts_WACV_2027_supplemental.pdf">[supp]</a>
   </div>
 </div>
 
