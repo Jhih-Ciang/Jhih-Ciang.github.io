@@ -142,6 +142,7 @@ author_profile: true
     </span><br>
     Yu-Chiao Cheng*, Chia-Hsin Chang*, Chiou-Shann Fuh, and <strong>Jhih-Ciang Wu</strong><br>
     <em>BMVC 2026</em> *Equal contribution
+    <a href="https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00152.pdf">[paper]</a>
     <a href="https://github.com/u-chow/CoDehaze">[code]</a> <!-- (Acceptance rate = 27.9% (404/1448)) -->
   </div>
 </div>
@@ -158,7 +159,8 @@ author_profile: true
     </span><br>
     Shang-Fu Chen, <strong>Jhih-Ciang Wu</strong>, Kuan-Chuan Peng, Wen-Huang Cheng, and Kailung Hua<br>
     <em>BMVC 2026</em>
-    <a href="https://arxiv.org/pdf/2608.26724">[paper]</a> <!-- (Acceptance rate = 27.9% (404/1448)) -->
+    <a href="https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00127.pdf">[paper]</a>
+    <a href="https://arxiv.org/pdf/2608.26724">[arXiv]</a> <!-- (Acceptance rate = 27.9% (404/1448)) -->
   </div>
 </div>
 
