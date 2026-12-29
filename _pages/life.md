@@ -4,6 +4,11 @@ permalink: /life/
 author_profile: true
 # Add each photo below with its date, filename, alt text, and caption.
 photos:
+  - date: "2026-12-28"
+    image: "20261228.jpg"
+    alt: "CVI Lab group photo at the 2026 year-end party"
+    caption: "2026 CVI Lab year-end party."
+
   - date: "2026-12-17"
     image: "20261217.jpg"
     alt: "ACCV 2026 in Osaka, Japan"
@@ -26,8 +31,8 @@ photos:
 
   - date: "2025-12-22"
     image: "20251222.jpg"
-    alt: "Year-end party"
-    caption: "CVI Lab year-end party."
+    alt: "2025 CVI Lab year-end party"
+    caption: "2025 CVI Lab year-end party."
 
   - date: "2025-11-26"
     image: "20251126.jpg"
